@@ -245,6 +245,9 @@ collections:
   semiotics:
     output: true
     permalink: /:collection/:path/
+  animorphing:
+    output: true
+    permalink: /animorphing/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -333,6 +336,14 @@ defaults:
   - scope:
       path: ""
       type: semiotics
+    values:
+      layout: single
+      author_profile: true
+      share: false
+      comments: false
+  - scope:
+      path: ""
+      type: animorphing
     values:
       layout: single
       author_profile: true
