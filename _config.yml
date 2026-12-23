@@ -95,7 +95,7 @@ publication_category:
 teaser                   : "https://raw.githubusercontent.com/fidelity-ofc/fidelity-ofc.github.io/601816122a5f5b0e3a086bff69a9ac92a4aae627/images/favicon.svg" # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
@@ -125,7 +125,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : true     # change to true to hide the RSS feed in the footer
+  hide                   : false # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 

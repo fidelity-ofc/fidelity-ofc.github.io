@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Nacre Accumulation or Deli's Delight's or Fidelity of Five Cups' Curio Corner</title>
+  <description>Like the humble oyster, I build up layer after layer of material until the core idea is fully encased within a little pearl which I leave lying around hoping you enjoy some part of it. </description>
+  <link>https://fidelity-ofc.github.io</link>
+  <lastBuildDate>
+    Tue, 22 Dec 2026 22:30:47 +0000
+  </lastBuildDate>
+  <ttl>10080</ttl>
+
+<!--
+<item>
+    <title>{Article Title}</title>
+    <description>
+      {A short description or preview of the article}
+    </description>
+    <link>{Link to the the web page of the article}</link>
+    <pubDate>
+      {Time and date in RFC 2822 format}
+    </pubDate>
+  </item>
+-->
+
+<item>
+    <title>Animorphs Landing Page</title>
+    <description>
+      This is where I will be logging the thoughts I think about each entry. Eventually.
+    </description>
+    <link>https://fidelity-ofc.github.io/animorphs/</link>
+    <pubDate>
+      Tue, 22 Dec 2026 22:30:47 +0000
+    </pubDate>
+  </item>
+
+
+</channel>
+</rss>
